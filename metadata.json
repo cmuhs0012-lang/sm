@@ -1,0 +1,6 @@
+{
+  "name": "PrismPlay",
+  "description": "Modern Android video player with MediaStore scanning, folders, continue watching, custom playlists, and Media3 ExoPlayer gesture controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

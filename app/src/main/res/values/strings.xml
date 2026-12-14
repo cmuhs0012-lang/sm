@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">PrismPlay</string>
+    <string name="continue_watching">Continue Watching</string>
+    <string name="play_last_video">Resume Last</string>
+    <string name="tab_all_videos">All Videos</string>
+    <string name="tab_folders">Folders</string>
+    <string name="tab_playlists">Playlists</string>
+    <string name="permission_title">Access Your Video Library</string>
+    <string name="permission_body">Allow PrismPlay to scan your device storage for MP4, MKV, AVI, and WebM videos, organized automatically by folder.</string>
+    <string name="grant_permission">Grant Video Access</string>
+    <string name="open_single_video">Open Video File</string>
+    <string name="empty_library_title">No Videos Found</string>
+    <string name="empty_library_body">Add MP4, MKV, AVI, or WebM files to your device or open a video directly using the file picker.</string>
+    <string name="create_playlist">New Playlist</string>
+    <string name="rename_playlist">Rename Playlist</string>
+    <string name="delete_playlist">Delete Playlist</string>
+    <string name="add_to_playlist">Add to Playlist</string>
+    <string name="unlock_controls">Tap to Unlock</string>
+</resources>
